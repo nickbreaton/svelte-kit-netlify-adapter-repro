@@ -1,2 +1,15 @@
-<h1>Welcome to SvelteKit</h1>
-<p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<script>
+    import { getRemoteData } from "$lib/data.remote";
+</script>
+
+<svelte:boundary>
+    {#snippet pending()}
+        <p>Loading remote data...</p>
+    {/snippet}
+
+    {#snippet failed()}
+        <p>Failed to load remote data.</p>
+    {/snippet}
+
+    <p>Remote data: {await getRemoteData()}</p>
+</svelte:boundary>
