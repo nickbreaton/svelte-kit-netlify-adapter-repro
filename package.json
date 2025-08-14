@@ -26,6 +26,6 @@
 		]
 	},
 	"dependencies": {
-		"@sveltejs/adapter-netlify": "^5.1.1"
+		"@sveltejs/adapter-netlify": "https://pkg.pr.new/sveltejs/kit/@sveltejs/adapter-netlify@14214"
 	}
 }

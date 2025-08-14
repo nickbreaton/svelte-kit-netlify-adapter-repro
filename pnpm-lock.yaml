@@ -9,7 +9,7 @@ onlyBuiltDependencies:
 
 dependencies:
   '@sveltejs/adapter-netlify':
-    specifier: ^5.1.1
+    specifier: https://pkg.pr.new/sveltejs/kit/@sveltejs/adapter-netlify@14214
     version: 5.1.1(@sveltejs/kit@2.30.0)
 
 devDependencies:
